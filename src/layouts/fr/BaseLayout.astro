@@ -1,0 +1,19 @@
+---
+import BaseLayout from "../BaseLayout.astro";
+---
+
+<BaseLayout lang="fr">
+	<header>
+		<h1>Mibiky Mercery</h1>
+		<nav>
+			<ul>
+				<li><a href="/fr/">Home</a></li>
+				<li><a href="/fr/a-propos">À propos</a></li>
+				<li><a href="/fr/contact">Contact</a></li>
+			</ul>
+		</nav>
+	</header>
+	<main>
+		<slot />
+	</main>
+</BaseLayout>
