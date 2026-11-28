@@ -1,10 +1,20 @@
 :root {
-    --col-black: #000000;
-    --col-porcelain: #fffcf8;
-    --col-prussian-blue:#000020;
-    --col-rebecca-purple: #5040a0;
-    --col-soft-apricot: #ffd0a0;
-    --col-soft-linen: #f4f0e4;
-    --col-tomato: #ff7050;
-    --col-white: #ffffff;
+    --col-black: rgb(000, 000, 000);
+    --col-porcelain: rgb(255 252 248);
+    --col-prussian-blue: rgb(000 000 032);
+    --col-rebecca-purple: rgb(080 064 160);
+    --col-soft-apricot: rgb(255 208 160);
+    --col-soft-linen: (244 240 228);
+    --col-tomato: rgb(255 112 080);
+    --col-white: rgb(255 255 255);
+
+    --col-gray-10: hsl(258, 7%, 10%);
+    --col-gray-20: hsl(258, 7%, 20%);
+    --col-gray-30: hsl(258, 7%, 30%);
+    --col-gray-40: hsl(258, 7%, 40%);
+    --col-gray-50: hsl(258, 7%, 50%);
+    --col-gray-60: hsl(258, 7%, 60%);
+    --col-gray-70: hsl(258, 7%, 70%);
+    --col-gray-80: hsl(258, 7%, 80%);
+    --col-gray-90: hsl(258, 7%, 90%);
 }

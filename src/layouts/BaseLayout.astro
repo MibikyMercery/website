@@ -4,15 +4,15 @@ import { getLangFromUrl } from "../i18n/utils";
 import HeadContent from "../components/HeadContent.astro";
 import HeaderContent from "../components/HeaderContent.astro";
 
-import "../styles/header.css"
+import "../styles/header.css";
 
 const lang = getLangFromUrl(Astro.url);
 ---
 
-<!DOCTYPE html>
+<!doctype html>
 <html lang={lang}>
 	<head>
-		<HeadContent />
+		<HeadContent title="Mibiky Mercery" />
 	</head>
 	<body>
 		<header>
@@ -23,10 +23,3 @@ const lang = getLangFromUrl(Astro.url);
 		</main>
 	</body>
 </html>
-
-<style is:global>
-	* {
-		font-family: var(--font-faculty-glyphic);
-		color: var(--col-black)
-	}
-</style>

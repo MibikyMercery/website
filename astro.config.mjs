@@ -15,6 +15,17 @@ export default defineConfig({
   },
   fonts: [{
     provider: fontProviders.local(),
+    name: "CourierPrimeCode",
+    cssVariable: "--font-courier-prime-code",
+    options: {
+      variants: [{
+        src: ['./src/fonts/CourierPrimeCode.woff2'],
+        weight: 'normal',
+        style: 'normal'
+      }]
+    }
+  },{
+    provider: fontProviders.local(),
     name: "FacultyGlyphic",
     cssVariable: "--font-faculty-glyphic",
     options: {

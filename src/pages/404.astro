@@ -1,0 +1,68 @@
+---
+import { Icon } from "astro-icon/components";
+
+import { getLangFromUrl, useTranslations } from "../i18n/utils";
+
+import HeadContent from "../components/HeadContent.astro";
+
+import "../styles/colors.css";
+
+const lang = getLangFromUrl(Astro.url);
+const t = useTranslations(lang);
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<HeadContent title="404: Not Found" />
+		<style>
+			body {
+				background-color: var(--col-prussian-blue);
+				color: var(--col-gray-80);
+				line-height: 1.5;
+				margin: 0;
+			}
+
+			.center {
+				align-items: center;
+				display: flex;
+				flex-direction: column;
+				margin-top: 50px;
+				text-align: center;
+			}
+
+			h1 {
+				color: var(--col-white);
+				font-family: var(--font-faculty-glyphic);
+				line-height: 2em;
+				margin-bottom: 0;
+			}
+
+			.statusCode {
+				color: var(--col-tomato);
+			}
+
+			pre {
+				color: var(--col-gray-80);
+				background: var(--col-black);
+				border: 1px solid var(--col-gray-50);
+				border-radius: 6px;
+				font-family: var(--font-courier-prime-code);
+				margin-top: 10;
+				padding: 8px 10px 4px 10px;
+			}
+		</style>
+	</head>
+	<body>
+		<main class="center">
+			<h1>
+				<p set:html={t("404.message")} />
+			</h1>
+			<Icon name="sad-otter" size={400} />
+			<h1>
+				<span class="statusCode">404:</span> Not found
+			</h1>
+			<pre>{t("404.path")}: {Astro.url.pathname}</pre>
+		</main>
+	</body>
+</html>
