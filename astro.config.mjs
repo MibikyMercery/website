@@ -6,13 +6,20 @@ import intl from 'astro-intl';
 
 // https://astro.build/config
 export default defineConfig({
+  i18n: {
+    locales: ["en", "fr"],
+    defaultLocale: "en",
+    routing: {
+      prefixDefaultLocale: true
+    }
+  },
   fonts: [{
     provider: fontProviders.local(),
     name: "FacultyGlyphic",
     cssVariable: "--font-faculty-glyphic",
     options: {
       variants: [{
-        src: ['./src/assets/fonts/FacultyGlyphic.woff2'],
+        src: ['./src/fonts/FacultyGlyphic.woff2'],
         weight: 'normal',
         style: 'normal'
       }]
@@ -23,7 +30,7 @@ export default defineConfig({
     cssVariable: "--font-galdeano",
     options: {
       variants: [{
-        src: ['./src/assets/fonts/Galdeano.woff2'],
+        src: ['./src/fonts/Galdeano.woff2'],
         weight: 'normal',
         style: 'normal'
       }]

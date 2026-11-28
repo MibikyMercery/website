@@ -1,0 +1,20 @@
+---
+import { Icon } from "astro-icon/components";
+
+import { getLangFromUrl, useTranslations } from "../i18n/utils";
+
+const lang = getLangFromUrl(Astro.url);
+const t = useTranslations(lang);
+---
+
+<!DOCTYPE html>
+<html lang={lang}>
+    <a href={`/${lang}/`}><Icon name="logo" size={60}/></a>
+    <nav>
+        <ul>
+            <li><a href={`/${lang}/`}> {t("nav.home")}</a></li>
+            <li><a href={`/${lang}/about/`}>{t("nav.about")}</a></li>
+            <li><a href={`/${lang}/contact/`}>{t("nav.contact")}</a></li>
+        </ul>
+    </nav>
+</html>
