@@ -1,13 +1,20 @@
 ---
+import "../styles/header.css"
+import { Font } from "astro:assets";
 const { lang } = Astro.props;
 ---
 
 <!DOCTYPE html>
 <html lang={lang}>
 	<head>
+		<Font cssVariable="--font-faculty-glyphic" />
+		<Font cssVariable="--font-galdeano" />
+		<link rel="icon" href="/favicon.ico" sizes="32x32">
+		<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+		<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+		<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+		<link rel="manifest" href="/site.webmanifest">
 		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
 		<meta name="viewport" content="width=device-width" />
 		<meta name="generator" content={Astro.generator} />
 		<title>Mibiky Mercery</title>
@@ -16,3 +23,10 @@ const { lang } = Astro.props;
 		<slot />
 	</body>
 </html>
+
+<style is:global>
+	* {
+		font-family: var(--font-faculty-glyphic);
+		color: var(--col-black)
+	}
+</style>
