@@ -1,13 +1,12 @@
 ---
+import "@/styles/globals.css";
+import "@/styles/header.css";
+import "@/styles/ui.css";
+
 import { Icon } from "astro-icon/components";
 
 import { HeadContent } from "@/components";
-import { getLangFromUrl, useTranslations } from "@/i18n/utils";
-
-import "@/styles/colors.css";
-
-const lang = getLangFromUrl(Astro.url);
-const t = useTranslations(lang);
+import { Button } from "@/ui";
 ---
 
 <!doctype html>
@@ -21,7 +20,17 @@ const t = useTranslations(lang);
 				line-height: 1.5;
 				margin: 0;
 			}
-
+			h1 {
+				color: var(--col-white);
+				font-family: var(--font-faculty-glyphic);
+				line-height: 2em;
+				margin-bottom: 0;
+			}
+			.button {
+				font-family: var(--font-faculty-glyphic);
+				background-color: var(--col-rebecca-purple);
+				margin-top: 20px;
+			}
 			.center {
 				align-items: center;
 				display: flex;
@@ -29,39 +38,21 @@ const t = useTranslations(lang);
 				margin-top: 50px;
 				text-align: center;
 			}
-
-			h1 {
-				color: var(--col-white);
-				font-family: var(--font-faculty-glyphic);
-				line-height: 2em;
-				margin-bottom: 0;
-			}
-
 			.statusCode {
 				color: var(--col-tomato);
-			}
-
-			pre {
-				color: var(--col-gray-80);
-				background: var(--col-black);
-				border: 1px solid var(--col-gray-50);
-				border-radius: 6px;
-				font-family: var(--font-courier-prime-code);
-				margin-top: 10;
-				padding: 8px 10px 4px 10px;
 			}
 		</style>
 	</head>
 	<body>
 		<main class="center">
 			<h1>
-				<p set:html={t("404.message")} />
+				<p>Oh no! <br> You've made a little otter very sad...</p>
 			</h1>
 			<Icon name="sad-otter" size={400} />
 			<h1>
 				<span class="statusCode">404:</span> Not found
 			</h1>
-			<pre>{t("404.path")}: {Astro.url.pathname}</pre>
+			<Button class="button" as="a" href="/">Home</Button>
 		</main>
 	</body>
 </html>

@@ -1,16 +1,13 @@
 ---
 import { Icon } from "astro-icon/components";
 
-import {
-    getLangFromUrl,
-    useTranslations
-} from "@/i18n/utils";
+import { getLangFromUrl, useTranslations } from "@/i18n/utils";
 import {
     Button,
     DropdownMenu,
     DropdownMenuContent,
     DropdownMenuGroup,
-    DropdownMenuItem
+    DropdownMenuItem,
 } from "@/ui";
 
 const lang = getLangFromUrl(Astro.url);
@@ -22,6 +19,12 @@ const t = useTranslations(lang);
 </a>
 <nav>
     <ul>
+        <style>
+            li {
+                font-family: var(--font-faculty-glyphic);
+                color: var(--col-porcelain);
+            }
+        </style>
         <li>
             <a href={`/${lang}/`}>{t("nav.home")}</a>
         </li>
@@ -43,15 +46,12 @@ const t = useTranslations(lang);
     </Button>
     <DropdownMenuContent class="dropdown-menu-content">
         <DropdownMenuGroup>
-            <DropdownMenuItem><a href="/en/">English</a></DropdownMenuItem>
-            <DropdownMenuItem><a href="/fr/">Français</a></DropdownMenuItem>
+            <DropdownMenuItem>
+                <a href="/en/">English</a>
+            </DropdownMenuItem>
+            <DropdownMenuItem>
+                <a href="/fr/">Français</a>
+            </DropdownMenuItem>
         </DropdownMenuGroup>
     </DropdownMenuContent>
 </DropdownMenu>
-
-<style>
-    li {
-        font-family: var(--font-faculty-glyphic);
-        color: var(--col-porcelain);
-    }
-</style>
