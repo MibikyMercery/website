@@ -41,3 +41,22 @@ All commands are run from the root of the project, from a terminal:
 ## 👀 Want to learn more?
 
 Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+
+## Visual Studio Code recommendations
+
+### Extensions
+
+ - Astro
+ - PostCSS Language Support
+ 
+### Settings
+
+In `.vscode/settings.json`.
+
+```
+{
+    "editor.rulers": [80],
+    "explorer.autoReveal": false,
+    "files.autoGuessEncoding": true,
+}
+```

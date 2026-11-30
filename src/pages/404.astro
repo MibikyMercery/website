@@ -1,11 +1,10 @@
 ---
 import { Icon } from "astro-icon/components";
 
-import { getLangFromUrl, useTranslations } from "../i18n/utils";
+import { HeadContent } from "@/components";
+import { getLangFromUrl, useTranslations } from "@/i18n/utils";
 
-import HeadContent from "../components/HeadContent.astro";
-
-import "../styles/colors.css";
+import "@/styles/colors.css";
 
 const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);

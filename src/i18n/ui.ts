@@ -1,4 +1,4 @@
-// Caution! When modifying both following variables, also modify in
+// Caution! When modifying both following variables, also modify them in
 // `astro.config.mjs` file.
 export const locales = ["en", "fr"];
 export const defaultLocale = "en";

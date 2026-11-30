@@ -1,18 +1,12 @@
 // @ts-check
-import { defineConfig, fontProviders } from 'astro/config';
+import { defineConfig, fontProviders } from "astro/config";
 
-import icon from 'astro-icon';
-import intl from 'astro-intl';
+import icon from "astro-icon";
+import intl from "astro-intl";
+import tailwindcss from "@tailwindcss/vite";
 
 // https://astro.build/config
 export default defineConfig({
-  i18n: {
-    locales: ["en", "fr"],
-    defaultLocale: "en",
-    routing: {
-      prefixDefaultLocale: true
-    }
-  },
   fonts: [{
     provider: fontProviders.local(),
     name: "CourierPrimeCode",
@@ -24,7 +18,7 @@ export default defineConfig({
         style: 'normal'
       }]
     }
-  },{
+  }, {
     provider: fontProviders.local(),
     name: "FacultyGlyphic",
     cssVariable: "--font-faculty-glyphic",
@@ -35,7 +29,7 @@ export default defineConfig({
         style: 'normal'
       }]
     }
-  },{
+  }, {
     provider: fontProviders.local(),
     name: "Galdeano",
     cssVariable: "--font-galdeano",
@@ -47,5 +41,15 @@ export default defineConfig({
       }]
     }
   }],
-  integrations: [icon(), intl()]
+  i18n: {
+    locales: ["en", "fr"],
+    defaultLocale: "en",
+    routing: {
+      prefixDefaultLocale: true
+    }
+  },
+  integrations: [icon(), intl()],
+  vite: {
+    plugins: [tailwindcss()],
+  },
 });
