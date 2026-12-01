@@ -1,0 +1,17 @@
+---
+import AutoRedirect from "astro-intl/components";
+
+import { locales, defaultLocale } from "@/lib/i18n";
+---
+
+<!-- Quick redirecting to user's language. -->
+
+<!doctype html>
+<html lang="en">
+    <head>
+        <title>Redirecting...</title>
+    </head>
+    <body>
+        <AutoRedirect locales={locales} defaultLocale={defaultLocale} />
+    </body>
+</html>

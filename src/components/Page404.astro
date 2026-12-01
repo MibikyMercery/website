@@ -1,0 +1,47 @@
+---
+import { Icon } from "astro-icon/components";
+
+import { Button } from "@/ui";
+---
+
+<style>
+    body {
+        background-color: var(--col-prussian-blue);
+        color: var(--col-gray-80);
+        line-height: 1.5;
+        margin: 0;
+    }
+    h1 {
+        color: var(--col-white);
+        font-family: var(--font-faculty-glyphic);
+        line-height: 2em;
+        margin-bottom: 0;
+    }
+    .button {
+        font-family: var(--font-faculty-glyphic);
+        background-color: var(--col-rebecca-purple);
+        margin-top: 20px;
+    }
+    .center {
+        align-items: center;
+        display: flex;
+        flex-direction: column;
+        margin-top: 50px;
+        text-align: center;
+    }
+    .statusCode {
+        color: var(--col-tomato);
+    }
+</style>
+<body>
+    <main class="center">
+        <h1>
+            <p>Oh no! <br> You've made a little otter very sad...</p>
+        </h1>
+        <Icon name="sad-otter" size={400} />
+        <h1>
+            <span class="statusCode">404:</span> Not found
+        </h1>
+        <Button class="button" as="a" href="/">Home</Button>
+    </main>
+</body>

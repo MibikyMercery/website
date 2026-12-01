@@ -1,23 +1,16 @@
 ---
-import "@/styles/globals.css";
-import "@/styles/header.css";
-import "@/styles/ui.css";
+import "@/styles/main.css";
 
-import { HeadContent, HeaderContent } from "@/components";
+import { Head, Header } from "@/components";
 ---
 
 <!doctype html>
 <html lang="en">
-	<head>
-		<HeadContent title="Mibiky Mercery" />
-	</head>
+	<Head title="Mibiky Mercery" />
 	<body>
-		<header>
-			<HeaderContent />
-		</header>
+		<Header />
 		<main>
 			<slot />
 		</main>
 	</body>
 </html>
----
