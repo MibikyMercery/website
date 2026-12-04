@@ -10,7 +10,7 @@ project.
 ### Extensions
 
  - Astro
- - PostCSS Language Support
+ - PostCSS Intellisense and Highlighting
  
 ### Settings
 

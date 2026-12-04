@@ -1,0 +1,38 @@
+@import './base/global.css';
+
+.home {
+    color: var(--col-comp-prim);
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 100px 200px 150px 100px;
+}
+
+.home-layer {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    font-family: var(--font-prim-header);
+    font-size: 18px;
+    justify-content: flex-end;
+}
+
+.home-see-more-button {
+    text-decoration: none;
+    background-color: alpha(from var(--col-comp-prim-var) / 10%);
+    border-radius: 10px;
+    color: var(--col-acc-prim);
+    margin-top: 40px;
+    padding: 10px 15px 10px 15px;
+    transition:
+        background-color 0.2s,
+        box-shadow 0.2s;
+}
+
+.home-see-more-button:hover {
+    background-color: alpha(from var(--col-comp-prim-var) / 15%);
+    box-shadow: 0px 10px 20px alpha(from var(--col-comp-prim-var) / 30%);
+}
+
+.home-title-icon {
+    font-size: 100px;
+}

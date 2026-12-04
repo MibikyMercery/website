@@ -1,0 +1,37 @@
+:root {
+    --col-black: rgb(000, 000, 000);
+    --col-porcelain: rgb(255 252 248);
+    --col-prussian-blue: rgb(000 000 032);
+    --col-rebecca-purple: rgb(080 064 160);
+    --col-soft-apricot: rgb(255 208 160);
+    --col-soft-linen: rgb(244 240 228);
+    --col-tomato: rgb(255 112 080);
+    --col-white: rgb(255 255 255);
+
+    --col-gray-10: hsl(258, 7%, 10%);
+    --col-gray-20: hsl(258, 7%, 20%);
+    --col-gray-30: hsl(258, 7%, 30%);
+    --col-gray-40: hsl(258, 7%, 40%);
+    --col-gray-50: hsl(258, 7%, 50%);
+    --col-gray-60: hsl(258, 7%, 60%);
+    --col-gray-70: hsl(258, 7%, 70%);
+    --col-gray-80: hsl(258, 7%, 80%);
+    --col-gray-90: hsl(258, 7%, 90%);
+
+    /* Dominant primary. */
+    --col-dom-prim: var(--col-prussian-blue);
+    /* Dominant secondary. */
+    --col-dom-sec: var(--col-black);
+    /* Complementary primary. */
+    --col-comp-prim: var(--col-porcelain);
+    /* Complementary primary variant. */
+    --col-comp-prim-var: var(--col-soft-linen);
+    /* Complementary secondary. */
+    --col-comp-sec: var(--col-white);
+    /* Accent primary. */
+    --col-acc-prim: var(--col-tomato);
+    /* Accent primary variant. */
+    --col-acc-prim-var: var(--col-soft-apricot);
+    /* Accent secondary. */
+    --col-acc-sec: var(--col-rebecca-purple);
+}

@@ -1,0 +1,27 @@
+---
+import "@/styles/home.css";
+
+import { Icon } from "astro-icon/components";
+
+import { getLangFromUrl, getTranslations } from "@/lib/utils";
+
+const lang = getLangFromUrl(Astro.url);
+const t = getTranslations(lang);
+---
+
+<div class="home">
+    <div class="home-layer"></div>
+    <div class="home-layer">
+        <Icon class="home-title-icon" name={`title-${lang}`} />
+    </div>
+    <div class="home-layer">
+        <span set:html={t("home.introduction")} />
+    </div>
+    <div class="home-layer">
+        <a
+            class="home-see-more-button"
+            href=`/${lang}/about`
+            set:html={t("home.see-more")}
+        />
+    </div>
+</div>

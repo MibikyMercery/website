@@ -1,47 +1,26 @@
 ---
-import { Icon } from "astro-icon/components";
+import "@/styles/page404.css";
 
-import { Button } from "@/ui";
+import { Icon } from "astro-icon/components";
 ---
 
-<style>
-    body {
-        background-color: var(--col-prussian-blue);
-        color: var(--col-gray-80);
-        line-height: 1.5;
-        margin: 0;
-    }
-    h1 {
-        color: var(--col-white);
-        font-family: var(--font-faculty-glyphic);
-        line-height: 2em;
-        margin-bottom: 0;
-    }
-    .button {
-        font-family: var(--font-faculty-glyphic);
-        background-color: var(--col-rebecca-purple);
-        margin-top: 20px;
-    }
-    .center {
-        align-items: center;
-        display: flex;
-        flex-direction: column;
-        margin-top: 50px;
-        text-align: center;
-    }
-    .statusCode {
-        color: var(--col-tomato);
-    }
-</style>
-<body>
-    <main class="center">
-        <h1>
-            <p>Oh no! <br> You've made a little otter very sad...</p>
-        </h1>
-        <Icon name="sad-otter" size={400} />
-        <h1>
-            <span class="statusCode">404:</span> Not found
-        </h1>
-        <Button class="button" as="a" href="/">Home</Button>
-    </main>
-</body>
+<div class="page404">
+    <div class="page404-introduction">
+        <p>
+            Oh no! <br /> You've made a little otter very sad&hellip;
+        </p>
+    </div>
+    <div class="page404-image">
+        <Icon class="page404-sad-otter-icon" name="sad-otter" />
+    </div>
+    <div class="page404-status">
+        <p>
+            <span class="page404-status-code">404:</span> Not found
+        </p>
+    </div>
+    <div class="page404-button">
+        <a class="page404-home-button" href="/">
+            Home
+        </a>
+    </div>
+</div>

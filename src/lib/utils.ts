@@ -30,9 +30,15 @@ export function getSubPathname(url: string) {
     return url.toString().split('/').slice(2).join('/');
 }
 
-export function useTranslations(lang: keyof typeof ui) {
+export function getTranslations(lang: keyof typeof ui) {
     const localizedUI: Record<string, string> = ui[lang];
     return function t(key: keyof (typeof ui)[typeof defaultLocale]) {
         return key in localizedUI ? localizedUI[key] : ui[defaultLocale][key];
     };
+}
+
+function htmlEncode(input: string) {
+    const textArea = document.createElement("textarea");
+    textArea.innerText = input;
+    return textArea.innerHTML.split("<br />").join("\n");
 }

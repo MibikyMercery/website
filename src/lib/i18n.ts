@@ -10,13 +10,29 @@ export const languages = {
 
 export const ui = {
 	en: {
-		"nav.home": "Home",
+		"head.about": " - About",
+		"head.contact": " - Contact",
+		"head.home": "",
+		"head.projects": " - Projects",
+		"home.introduction":
+			`An exploration project of storytelling in all its forms.`,
+		"home.see-more": "See more &hellip;",
 		"nav.about": "About",
-		"nav.contact": "Contact"
+		"nav.contact": "Contact",
+		"nav.home": "Home",
+		"nav.projects": "Projects",
 	},
 	fr: {
-		"nav.home": "Accueil",
+		"head.about": " - À propos",
+		"head.contact": " - Contact",
+		"head.home": "",
+		"head.projects": " - Projets",
+		"home.introduction":
+			`Un projet d'exploration de la narration sous toutes ses formes.`,
+		"home.see-more": "En savoir plus &hellip;",
 		"nav.about": "À propos",
-		"nav.contact": "Contact"
+		"nav.contact": "Contact",
+		"nav.home": "Accueil",
+		"nav.projects": "Projets",
 	},
 } as const;

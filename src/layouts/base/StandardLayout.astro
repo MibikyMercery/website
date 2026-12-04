@@ -1,0 +1,25 @@
+---
+import { Head, Header } from "@/components/base";
+import { metadata } from "@/data";
+
+import {
+    getLangFromUrl,
+    getTranslations,
+} from "@/lib/utils";
+
+const lang = getLangFromUrl(Astro.url);
+const { titlekey } = Astro.props;
+const t = getTranslations(lang);
+const headkey = `head.${titlekey}` as keyof typeof t;
+---
+
+<!doctype html>
+<html lang="en">
+	<Head title=`${metadata.projectName}${t(headkey)}` />
+	<body>
+		<Header />
+		<main>
+			<slot />
+		</main>
+	</body>
+</html>

@@ -1,0 +1,44 @@
+@import './base/global.css';
+
+.page404 {
+    color: var(--col-comp-prim);
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 100px 300px 40px 80px;
+}
+
+.page404-sad-otter-icon {
+    font-size: 300px;
+}
+
+.page404-button,
+.page404-image,
+.page404-introduction,
+.page404-status {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    font-family: var(--font-technical-content);
+    font-size: 18px;
+    justify-content: center;
+    text-align: center;
+    line-height: 36px;
+}
+
+.page404-home-button {
+    background-color: var(--col-acc-sec);
+    border-radius: 10px;
+    border-style: solid;
+    border-width: 0px;
+    color: var(--col-comp-prim);
+    padding: 4px 12px 4px 12px;
+    text-decoration: none;
+}
+
+.page404-home-button:hover {
+    border-width: 1px;
+}
+
+.page404-status-code {
+    color: var(--col-acc-prim);
+}

@@ -1,0 +1,10 @@
+:root {
+    /* Primary header. */
+    --font-prim-header: var(--font-faculty-glyphic);
+    /* Secondary header. */
+    --font-sec-header: var(--font-galdeano);
+    /* Text content. */
+    --font-text-content: var(--font-galdeano);
+    /* Technical content. */
+    --font-technical-content: var(--font-courier-prime-code);
+}

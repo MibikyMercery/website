@@ -1,9 +1,105 @@
+@import './base/global.css';
+
 header {
+    display: grid;
+    grid-template-columns: 80px 1fr 80px;
+    height: 80px;
+    left: 0px;
+    padding: 10px 10px 10px 10px;
+    position: fixed;
+    right: 0px;
+}
+
+.header-left,
+.header-middle,
+.header-right {
     align-items: center;
     display: flex;
-    justify-content: space-between;
-    padding-bottom: 10px;
-    padding-left: 20px;
-    padding-right: 40px;
-    padding-top: 10px;
+    justify-content: center;
+}
+
+.language-button {
+    align-items: center;
+    color: var(--col-comp-prim-var);
+    display: flex;
+    background-color: alpha(from var(--col-comp-prim-var) / 15%);
+    border-color: alpha(from var(--col-comp-prim-var) / 60%);
+    border-radius: 10px;
+    border-style: solid;
+    border-width: 0px;
+    padding: 8px 10px 8px 10px;
+    transition: background-color 0.2s, padding 0.2s;
+}
+
+.language-button:hover {
+    background-color: alpha(from var(--col-comp-prim-var) / 30%);
+    border-width: 1px;
+    padding: 10.2px 12px 10.2px 12px;
+}
+
+.language-button:active {
+    background-color: alpha(from var(--col-acc-prim) / 60%);
+}
+
+.language-icon {
+    color: var(--col-dom-sec);
+    font-size: 25px;
+}
+
+.logo-icon {
+    color: var(--col-dom-sec);
+    font-size: 60px;
+    margin-bottom: -3.8px;
+    transition: font-size 0.2s;
+}
+
+.logo-icon:hover {
+    font-size: 65px;
+}
+
+.logo-icon:active {
+    font-size: 55px;
+    opacity: 0.5;
+}
+
+.navigation {
+    display: flex;
+    gap: 5px;
+}
+
+.navigation-button {
+    align-items: center;
+    color: var(--col-comp-prim-var);
+    border-color: alpha(from var(--col-comp-prim-var) / 30%);
+    border-radius: 5px;
+    border-style: solid;
+    border-width: 0px;
+    display: flex;
+    font-family: var(--font-prim-header);
+    height: 40px;
+    justify-content: center;
+    text-decoration: none;
+    transition:
+        background-color 0.2s,
+        border-radius 0.6s,
+        width 0.2s;
+    width: 90px;
+}
+
+.navigation-button:hover {
+    background-color: alpha(from var(--col-comp-prim-var) / 15%);
+    border-radius: 10px;
+    border-width: 1px;
+}
+
+.navigation-button:active {
+    background-color: alpha(from var(--col-acc-prim) / 60%);
+}
+
+.navigation-button-container {
+    align-items: center;
+    display: flex;
+    height: 42px;
+    justify-content: center;
+    width: 92px;
 }
