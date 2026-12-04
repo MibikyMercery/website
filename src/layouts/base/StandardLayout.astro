@@ -1,11 +1,8 @@
 ---
-import { Head, Header } from "@/components/base";
+import { Footer, Head, Header } from "@/components/base";
 import { metadata } from "@/data";
 
-import {
-    getLangFromUrl,
-    getTranslations,
-} from "@/lib/utils";
+import { getLangFromUrl, getTranslations } from "@/lib/utils";
 
 const lang = getLangFromUrl(Astro.url);
 const { titlekey } = Astro.props;
@@ -21,5 +18,6 @@ const headkey = `head.${titlekey}` as keyof typeof t;
 		<main>
 			<slot />
 		</main>
+		<Footer />
 	</body>
 </html>

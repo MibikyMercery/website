@@ -27,12 +27,12 @@
 
 .page404-home-button {
     background-color: var(--col-acc-sec);
+    border-color: alpha(from var(--col-comp-prim) / 50%);
     border-radius: 10px;
     border-style: solid;
     border-width: 0px;
     color: var(--col-comp-prim);
-    padding: 4px 12px 4px 12px;
-    text-decoration: none;
+    padding: 4px 14px 4px 14px;;
 }
 
 .page404-home-button:hover {

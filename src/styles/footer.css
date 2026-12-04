@@ -1,0 +1,44 @@
+@import './base/global.css';
+
+footer {
+    background: radial-gradient(
+        at bottom,
+        alpha(from var(--col-comp-sec) / 20%) 0%,
+        alpha(from var(--col-comp-sec) / 10%) 40%,
+        alpha(from var(--col-comp-sec) / 0%) 100%
+        );
+    display: grid;
+    font-family: var(--font-technical-content);
+    font-size: 12px;
+    grid-template-rows: 1fr auto auto 1fr;
+    height: 80px;
+    left: 0px;
+    right: 0px;
+}
+
+.footer-info {
+    color: alpha(from var(--col-comp-prim) / 40%);
+}
+
+.footer-navigation {
+    display: flex;
+    gap: 20px;
+}
+
+.footer-navigation-button {
+    align-items: center;
+    color: alpha(from var(--col-comp-prim) / 60%);
+    display: flex;
+    justify-content: center;
+}
+
+.footer-navigation-button:hover {
+    color: alpha(from var(--col-acc-prim) / 60%);
+}
+
+.footer-layer {
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    height: 25px;
+}

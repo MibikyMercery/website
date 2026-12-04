@@ -4,7 +4,7 @@
     color: var(--col-comp-prim);
     display: grid;
     grid-template-columns: 1fr;
-    grid-template-rows: 100px 200px 150px 100px;
+    grid-template-rows: 100px 200px 150px 100px 1fr;
 }
 
 .home-layer {
@@ -17,8 +17,7 @@
 }
 
 .home-see-more-button {
-    text-decoration: none;
-    background-color: alpha(from var(--col-comp-prim-var) / 10%);
+    background-color: alpha(from var(--col-comp-prim) / 10%);
     border-radius: 10px;
     color: var(--col-acc-prim);
     margin-top: 40px;
@@ -29,10 +28,11 @@
 }
 
 .home-see-more-button:hover {
-    background-color: alpha(from var(--col-comp-prim-var) / 15%);
-    box-shadow: 0px 10px 20px alpha(from var(--col-comp-prim-var) / 30%);
+    background-color: alpha(from var(--col-comp-prim) / 15%);
+    box-shadow: 0px 10px 20px alpha(from var(--col-comp-prim) / 30%);
 }
 
 .home-title-icon {
     font-size: 100px;
+    color: var(--col-comp-prim);
 }
