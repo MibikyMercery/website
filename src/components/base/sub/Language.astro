@@ -1,0 +1,12 @@
+---
+import { Icon } from "astro-icon/components";
+
+import { getLangOplangFromUrl, getSubPathname } from "@/lib/utils";
+
+const [lang, oplang] = getLangOplangFromUrl(Astro.url);
+const subpathname = getSubPathname(Astro.url.pathname);
+---
+
+<a class="language-button" href={`/${oplang}/${subpathname}`}>
+    <Icon class="language-icon" name={`language-${lang}`} />
+</a>

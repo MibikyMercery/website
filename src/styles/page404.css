@@ -1,45 +1,45 @@
 @import './base/global/global.css';
 
 .page404 {
+
     color: var(--col-comp-prim);
     display: grid;
     grid-template-columns: 1fr;
     grid-template-rows: 100px 300px 40px 80px;
-}
 
-.page404-sad-otter-icon {
-    font-size: 18.75rem;
-}
+    .button,
+    .image,
+    .introduction,
+    .status {
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        font-family: var(--font-technical-content);
+        font-size: 1.1rem;
+        justify-content: center;
+        text-align: center;
+        text-wrap: balance;
+        line-height: 36px;
+    }
 
-.page404-button,
-.page404-image,
-.page404-introduction,
-.page404-status {
-    display: flex;
-    align-items: center;
-    flex-direction: column;
-    font-family: var(--font-technical-content);
-    font-size: 1.1rem;
-    justify-content: center;
-    text-align: center;
-    text-wrap: balance;
-    line-height: 36px;
-}
+    .home-button {
+        background-color: var(--col-acc-sec);
+        border: 1px solid alpha(from currentColor / 0%);
+        border-radius: 10px;
+        color: var(--col-comp-prim);
+        padding: 4px 14px 2px 14px;
+        transition: border-color 0.2s;
+    }
 
-.page404-home-button {
-    background-color: var(--col-acc-sec);
-    border-color: alpha(from currentColor / 50%);
-    border-radius: 10px;
-    border-style: solid;
-    border-width: 0px;
-    color: var(--col-comp-prim);
-    padding: 4px 14px 2px 14px;;
-}
+    .home-button:hover {
+        border-color: alpha(from currentColor / 50%);
+    }
 
-.page404-home-button:hover {
-    border-width: 1px;
-}
+    .sad-otter-icon {
+        font-size: 18.75rem;
+    }
 
-.page404-status-code {
-    color: var(--col-acc-prim);
+    .status-code {
+        color: var(--col-acc-prim);
+    }
 }

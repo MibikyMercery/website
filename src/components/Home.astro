@@ -10,16 +10,16 @@ const t = getTranslations(lang);
 ---
 
 <div class="home">
-    <div class="home-layer"></div>
-    <div class="home-layer">
-        <Icon class="home-title-icon" name={`title-${lang}`} />
+    <div class="layer"></div>
+    <div class="layer">
+        <Icon class="title-icon" name={`title-${lang}`} />
     </div>
-    <div class="home-layer">
+    <div class="layer">
         <span set:html={t("home.introduction")} />
     </div>
-    <div class="home-layer">
+    <div class="layer">
         <a
-            class="home-see-more-button"
+            class="see-more-button"
             href=`/${lang}/about`
             set:html={t("home.see-more")}
         />

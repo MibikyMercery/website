@@ -1,80 +1,83 @@
 @import './global/global.css';
 
 footer {
+
     display: grid;
     grid-template-areas: "stack";
-}
 
-.footer-background {
-    color: var(--col-comp-sec);
-    background: radial-gradient(
-        at bottom,
-        alpha(from currentColor / 20%) 0%,
-        alpha(from currentColor / 10%) 40%,
-        alpha(from currentColor / 0%) 100%
-        );
-    grid-area: stack;
-    opacity: 1;
-    position: relative;
-    transition: opacity 0.4s;
-    z-index: 0;
-}
+    .background {
+        color: var(--col-comp-sec);
+        background: radial-gradient(at bottom,
+                alpha(from currentColor / 20%) 0%,
+                alpha(from currentColor / 10%) 40%,
+                alpha(from currentColor / 0%) 100%);
+        grid-area: stack;
+        opacity: 1;
+        position: relative;
+        transition: opacity 0.4s;
+        z-index: 0;
+    }
 
-.footer-background::before {
-    color: var(--col-comp-sec);
-    background: radial-gradient(
-        at bottom,
-        alpha(from currentColor / 4%) 0%,
-        alpha(from currentColor / 2%) 40%,
-        alpha(from currentColor / 0%) 100%
-        );
-    bottom: 0px;
-    content: '';
-    left: 0px;
-    opacity: 0;
-    position: absolute;
-    right: 0px;
-    top: 0px;
-    transition: opacity 0.4s;
-}
+    .background::before {
+        color: var(--col-comp-sec);
+        background: radial-gradient(at bottom,
+                alpha(from currentColor / 4%) 0%,
+                alpha(from currentColor / 2%) 40%,
+                alpha(from currentColor / 0%) 100%);
+        bottom: 0px;
+        content: '';
+        left: 0px;
+        opacity: 0;
+        position: absolute;
+        right: 0px;
+        top: 0px;
+        transition: opacity 0.4s;
+    }
 
-.footer-content {
-    display: grid;
-    font-family: var(--font-technical-content);
-    font-size: 0.75rem;
-    grid-area: stack;
-    grid-template-rows: 1fr auto auto 1fr;
-    height: 80px;
-    left: 0px;
-    right: 0px;
-    z-index: 1;
-}
+    .content {
+        display: grid;
+        font-family: var(--font-technical-content);
+        font-size: 0.75rem;
+        grid-area: stack;
+        grid-template-rows: 1fr auto auto 1fr;
+        height: 80px;
+        left: 0px;
+        right: 0px;
+        z-index: 1;
+    }
 
-.footer-content:hover + .footer-background::before {
-    opacity: 1;
-}
+    .content:hover+.background::before {
+        opacity: 1;
+    }
 
-.footer-info {
-    color: alpha(from var(--col-comp-prim) / 40%);
-}
+    .info {
+        color: alpha(from var(--col-comp-prim) / 40%);
+    }
 
-.footer-navigation {
-    display: flex;
-    gap: 20px;
-}
+    .navigation {
+        display: flex;
+        gap: 20px;
+    }
 
-.footer-navigation-button {
-    color: alpha(from var(--col-comp-prim) / 60%);
-    display: flex;
-}
+    .navigation ul {
+        list-style: none;
+        display: flex;
+        gap: 15px;
+    }
 
-.footer-navigation-button:hover {
-    color: alpha(from var(--col-acc-prim) / 60%);
-}
+    .navigation-button {
+        color: alpha(from var(--col-comp-prim) / 60%);
+        display: flex;
+    }
 
-.footer-layer {
-    align-items: center;
-    display: flex;
-    justify-content: center;
-    height: 25px;
+    .navigation-button:hover {
+        color: alpha(from var(--col-acc-prim) / 60%);
+    }
+
+    .layer {
+        align-items: center;
+        display: flex;
+        justify-content: center;
+        height: 25px;
+    }
 }
