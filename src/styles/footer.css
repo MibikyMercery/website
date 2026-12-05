@@ -1,19 +1,56 @@
 @import './base/global.css';
 
 footer {
+    display: grid;
+    grid-template-areas: "stack";
+}
+
+.footer-background {
     background: radial-gradient(
         at bottom,
         alpha(from var(--col-comp-sec) / 20%) 0%,
         alpha(from var(--col-comp-sec) / 10%) 40%,
         alpha(from var(--col-comp-sec) / 0%) 100%
         );
+    grid-area: stack;
+    opacity: 1;
+    position: relative;
+    transition: opacity 0.4s;
+    z-index: 0;
+}
+
+.footer-background::before {
+    background: radial-gradient(
+        at bottom,
+        alpha(from var(--col-comp-sec) / 4%) 0%,
+        alpha(from var(--col-comp-sec) / 2%) 40%,
+        alpha(from var(--col-comp-sec) / 0%) 100%
+        );
+    bottom: 0px;
+    content: '';
+    grid-area: stack;
+    left: 0px;
+    opacity: 0;
+    position: absolute;
+    right: 0px;
+    top: 0px;
+    transition: opacity 0.4s;
+}
+
+.footer-content {
     display: grid;
     font-family: var(--font-technical-content);
-    font-size: 12px;
+    font-size: 0.75rem;
+    grid-area: stack;
     grid-template-rows: 1fr auto auto 1fr;
     height: 80px;
     left: 0px;
     right: 0px;
+    z-index: 1;
+}
+
+.footer-content:hover + .footer-background::before {
+    opacity: 1;
 }
 
 .footer-info {
@@ -26,10 +63,8 @@ footer {
 }
 
 .footer-navigation-button {
-    align-items: center;
     color: alpha(from var(--col-comp-prim) / 60%);
     display: flex;
-    justify-content: center;
 }
 
 .footer-navigation-button:hover {

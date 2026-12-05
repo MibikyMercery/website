@@ -35,7 +35,7 @@ header {
 
 .header-language-icon {
     color: var(--col-dom-sec);
-    font-size: 25px;
+    font-size: 1.6rem;
 }
 
 .header-layer {
@@ -46,17 +46,17 @@ header {
 
 .header-logo-icon {
     color: var(--col-dom-sec);
-    font-size: 60px;
+    font-size: 3.75rem;
     margin-bottom: -3.8px;
     transition: font-size 0.2s;
 }
 
 .header-logo-icon:hover {
-    font-size: 65px;
+    font-size: 4rem;
 }
 
 .header-logo-icon:active {
-    font-size: 55px;
+    font-size: 3.5rem;
     opacity: 0.5;
 }
 

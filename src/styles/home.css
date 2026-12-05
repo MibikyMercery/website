@@ -12,7 +12,7 @@
     display: flex;
     flex-direction: column;
     font-family: var(--font-prim-header);
-    font-size: 18px;
+    font-size: 1.1rem;
     justify-content: flex-end;
 }
 
@@ -33,6 +33,6 @@
 }
 
 .home-title-icon {
-    font-size: 100px;
+    font-size: 6.25rem;
     color: var(--col-comp-prim);
 }

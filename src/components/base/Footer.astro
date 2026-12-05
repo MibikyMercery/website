@@ -1,38 +1,34 @@
 ---
 import "@/styles/footer.css";
 
-import {
-    getLangOplangFromUrl,
-    getSubPathname,
-    getTranslations,
-} from "@/lib/utils";
+import { getLangFromUrl, getTranslations } from "@/lib/utils";
 
-const [lang, oplang] = getLangOplangFromUrl(Astro.url);
-const subpathname = getSubPathname(Astro.url.pathname);
+const lang = getLangFromUrl(Astro.url);
 const t = getTranslations(lang);
 ---
 
 <footer>
-    <div class="footer-layer-space"></div>
-    <div class="footer-layer">
-        <nav class="footer-navigation">
-            <a class="footer-navigation-button" href={`/${lang}/`}>
-                {t("nav.home")}
-            </a>
-            <a class="footer-navigation-button" href={`/${lang}/about/`}>
-                {t("nav.about")}
-            </a>
-            <a class="footer-navigation-button" href={`/${lang}/projects/`}>
-                {t("nav.projects")}
-            </a>
-            <a class="footer-navigation-button" href={`/${lang}/contact/`}>
-                {t("nav.contact")}
-            </a>
-        </nav>
-    </div>
-    <div class="footer-layer">
-        <div class="footer-info">
-            2026 Mibiky Mercery
+    <div class="footer-content">
+        <div class="footer-layer-space"></div>
+        <div class="footer-layer">
+            <nav class="footer-navigation">
+                <a class="footer-navigation-button" href={`/${lang}/`}>
+                    {t("nav.home")}
+                </a>
+                <a class="footer-navigation-button" href={`/${lang}/about/`}>
+                    {t("nav.about")}
+                </a>
+                <a class="footer-navigation-button" href={`/${lang}/projects/`}>
+                    {t("nav.projects")}
+                </a>
+                <a class="footer-navigation-button" href={`/${lang}/contact/`}>
+                    {t("nav.contact")}
+                </a>
+            </nav>
+        </div>
+        <div class="footer-layer">
+            <div class="footer-info">2026 Mibiky Mercery</div>
         </div>
     </div>
+    <div class="footer-background"></div>
 </footer>
