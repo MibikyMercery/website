@@ -1,4 +1,4 @@
-@import './base/global.css';
+@import './base/global/global.css';
 
 .page404 {
     color: var(--col-comp-prim);
@@ -22,17 +22,18 @@
     font-size: 1.1rem;
     justify-content: center;
     text-align: center;
+    text-wrap: balance;
     line-height: 36px;
 }
 
 .page404-home-button {
     background-color: var(--col-acc-sec);
-    border-color: alpha(from var(--col-comp-prim) / 50%);
+    border-color: alpha(from currentColor / 50%);
     border-radius: 10px;
     border-style: solid;
     border-width: 0px;
     color: var(--col-comp-prim);
-    padding: 4px 14px 4px 14px;;
+    padding: 4px 14px 2px 14px;;
 }
 
 .page404-home-button:hover {

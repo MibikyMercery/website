@@ -1,0 +1,29 @@
+@import './colors.css';
+@import './fonts.css';
+
+* {
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+    text-decoration: none;
+}
+
+/* -- Structure strategy --
+
+ -> Standard layout
+The body contains the header, the main and the footer. The header is set with a
+fixed position. Thus, the body grid template presents only two rows (main and
+footer), because the fixed position of the header removes it from the template.
+
+-> Empty layout
+The body contains only the main. The grid template defined above still works,
+because the main remains at the same row position.
+
+*/
+
+body {
+    background-color: var(--col-dom-prim);
+    display: grid;
+    grid-template-rows: 1fr auto;
+    min-height: 100vh;
+}

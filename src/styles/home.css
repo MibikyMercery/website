@@ -1,10 +1,11 @@
-@import './base/global.css';
+@import './base/global/global.css';
 
 .home {
     color: var(--col-comp-prim);
     display: grid;
     grid-template-columns: 1fr;
     grid-template-rows: 100px 200px 150px 100px 1fr;
+    padding-bottom: 80px;
 }
 
 .home-layer {
@@ -14,6 +15,10 @@
     font-family: var(--font-prim-header);
     font-size: 1.1rem;
     justify-content: flex-end;
+    justify-items: center;
+    line-height: 1.5em;
+    text-align: center;
+    text-wrap: balance;
 }
 
 .home-see-more-button {
@@ -33,6 +38,6 @@
 }
 
 .home-title-icon {
-    font-size: 6.25rem;
+    font-size: min(6.25rem, 15vw);
     color: var(--col-comp-prim);
 }
