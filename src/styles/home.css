@@ -12,11 +12,8 @@
         align-items: center;
         display: flex;
         flex-direction: column;
-        font-family: var(--font-prim-header);
-        font-size: 1.1rem;
+        font: 1.1rem/1.5em var(--font-prim-header);
         justify-content: flex-end;
-        justify-items: center;
-        line-height: 1.5em;
         text-align: center;
         text-wrap: balance;
     }
@@ -34,7 +31,7 @@
 
     .see-more-button:hover {
         background-color: alpha(from var(--col-comp-prim) / 15%);
-        box-shadow: 0px 10px 20px alpha(from var(--col-comp-prim) / 30%);
+        box-shadow: 0 10px 20px alpha(from var(--col-comp-prim) / 30%);
     }
 
     .title-icon {

@@ -1,20 +1,32 @@
 ---
 import "@/styles/base/header.css";
 
-import { Language, Logo, Navigation } from "./sub";
+import { LanguageButton, LogoButton, MenuButton, Navigation } from "./sub";
 ---
 
 <header>
     <div class="content">
-        <div class="layer">
-            <Logo />
+        <div class="logo-button-container">
+            <LogoButton />
         </div>
-        <div class="layer">
+        <div class="navigation-container mobileOff">
             <Navigation />
         </div>
-        <div class="layer">
-            <Language />
+        <div class="language-button-container mobileOff">
+            <LanguageButton />
         </div>
+        <div class="menu-button-container mobileOnly">
+            <MenuButton />
+        </div>
+        <div class="sidebar" id="sidebar">
+            <div class="language-button-container">
+                <LanguageButton />
+            </div>
+            <div class="navigation-container">
+                <Navigation />
+            </div>
+        </div>
+        <div class="overlay"></div>
     </div>
     <div class="background"></div>
 </header>

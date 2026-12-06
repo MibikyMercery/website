@@ -4,6 +4,7 @@ footer {
 
     display: grid;
     grid-template-areas: "stack";
+    z-index: 0;
 
     .background {
         color: var(--col-comp-sec);
@@ -24,25 +25,20 @@ footer {
                 alpha(from currentColor / 4%) 0%,
                 alpha(from currentColor / 2%) 40%,
                 alpha(from currentColor / 0%) 100%);
-        bottom: 0px;
         content: '';
-        left: 0px;
+        inset: 0;
         opacity: 0;
         position: absolute;
-        right: 0px;
-        top: 0px;
         transition: opacity 0.4s;
     }
 
     .content {
         display: grid;
-        font-family: var(--font-technical-content);
-        font-size: 0.75rem;
+        font: 0.75rem var(--font-technical-content);
         grid-area: stack;
         grid-template-rows: 1fr auto auto 1fr;
+        inset: auto 0;
         height: 80px;
-        left: 0px;
-        right: 0px;
         z-index: 1;
     }
 
