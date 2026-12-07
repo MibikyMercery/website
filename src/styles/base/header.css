@@ -69,7 +69,6 @@ header {
     }
 
     .language-icon {
-        color: var(--col-dom-sec);
         font-size: 1.6rem;
     }
 
@@ -196,7 +195,7 @@ header {
 
         .language-button-container {
             height: 85px;
-            width: 85px;
+            width: 100px;
         }
 
         .navigation {

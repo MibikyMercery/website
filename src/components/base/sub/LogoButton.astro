@@ -6,6 +6,6 @@ import { getLangFromUrl } from "@/lib/utils";
 const lang = getLangFromUrl(Astro.url);
 ---
 
-<a class="logo-button" href={`/${lang}/`}>
+<a aria-label="logo link to home page" class="logo-button" href={`/${lang}/`}>
     <Icon class="logo-icon" name="logo" />
 </a>

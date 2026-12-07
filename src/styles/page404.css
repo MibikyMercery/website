@@ -2,24 +2,25 @@
 
 .page404 {
 
+    align-items: center;
     color: var(--col-comp-prim);
-    display: grid;
-    grid-template-columns: 1fr;
-    grid-template-rows: 100px 300px 40px 80px;
+    display: flex;
+    flex-direction: column;
+    font: 1.1rem/2.25rem var(--font-technical-content);
+    padding: 0 20px;
 
-    .button,
-    .image,
+    .home-button,
     .introduction,
     .status {
         display: flex;
-        align-items: center;
-        flex-direction: column;
-        font-family: var(--font-technical-content);
-        font-size: 1.1rem;
         justify-content: center;
+        white-space: pre;
         text-align: center;
         text-wrap: balance;
-        line-height: 36px;
+    }
+
+    .happy-otter-icon {
+        font-size: 20rem;
     }
 
     .home-button {
@@ -29,14 +30,15 @@
         color: var(--col-comp-prim);
         padding: 4px 14px 2px 14px;
         transition: border-color 0.2s;
+        width: 80px;
     }
 
     .home-button:hover {
         border-color: alpha(from currentColor / 50%);
     }
 
-    .sad-otter-icon {
-        font-size: 18.75rem;
+    .status {
+        margin: 30px 0 20px 0;
     }
 
     .status-code {

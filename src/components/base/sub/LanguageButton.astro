@@ -7,6 +7,6 @@ const [lang, oplang] = getLangOplangFromUrl(Astro.url);
 const subpathname = getSubPathname(Astro.url.pathname);
 ---
 
-<a class="language-button" href={`/${oplang}/${subpathname}`}>
+<a aria-label="link to other language page" class="language-button" href={`/${oplang}/${subpathname}`}>
     <Icon class="language-icon" name={`language-${lang}`} />
 </a>

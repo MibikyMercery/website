@@ -5,22 +5,15 @@ import { Icon } from "astro-icon/components";
 ---
 
 <div class="page404">
-    <div class="introduction">
-        <p>
-            Oh no! <br /> You've made a little otter very sad&hellip;
-        </p>
-    </div>
-    <div class="image">
-        <Icon class="sad-otter-icon" name="sad-otter" />
-    </div>
-    <div class="status">
-        <p>
-            <span class="status-code">404:</span> Not found
-        </p>
-    </div>
-    <div class="button">
-        <a class="home-button" href="/">
-            Home
-        </a>
-    </div>
+    <p class="status">
+        <span class="status-code">404:</span> Not found
+    </p>
+    <p class="introduction">
+        Oh no, the page is not found&hellip; <br>
+        Fortunately, a little happy otter is here to bring you home!
+    </p>
+    <Icon class="happy-otter-icon" name="happy-otter" />
+    <a class="home-button" href="/">
+        Home
+    </a>
 </div>

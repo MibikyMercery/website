@@ -19,20 +19,40 @@ overlay?.addEventListener('click', () => {
     closeSidebar()
 });
 
+// Initial updates.
+updateSidebar(media)
+updateAccessibility()
+
+
 function closeSidebar() {
     // Close the sidebar and the menu button.
     icon?.classList.remove('active')
     sidebar?.classList.remove('show')
+    updateAccessibility()
 }
 
 function toggleSidebar() {
     // Toggle (open or close) the sidebar and the menu button.
     icon?.classList.toggle('active')
     sidebar?.classList.toggle('show')
+    updateAccessibility()
+}
+
+function updateAccessibility() {
+    // Update the accessibility attributes.
+    if (sidebar.classList.contains('show')) {
+        button?.setAttribute('aria-expanded', 'true')
+        sidebar?.removeAttribute('inert')
+    }
+    else {
+        button?.setAttribute('aria-expanded', 'false')
+        sidebar?.setAttribute('inert', '')
+    }
+    console.log(button.attributes)
 }
 
 function updateSidebar(e) {
-    // Update the sidebar depending on the media event.
+    // Update the sidebar.
     const isMobile = e.matches
     if (!isMobile) {
         closeSidebar()

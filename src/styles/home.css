@@ -2,27 +2,25 @@
 
 .home {
 
+    align-items: center;
     color: var(--col-comp-prim);
-    display: grid;
-    grid-template-columns: 1fr;
-    grid-template-rows: 100px 200px 150px 100px 1fr;
-    padding-bottom: 80px;
+    display: flex;
+    flex-direction: column;
+    font: 1.1rem/1.5em var(--font-prim-header);
+    padding: 0 20px 80px 20px;
+    text-align: center;
+    text-wrap: balance;
 
-    .layer {
-        align-items: center;
-        display: flex;
-        flex-direction: column;
-        font: 1.1rem/1.5em var(--font-prim-header);
-        justify-content: flex-end;
-        text-align: center;
-        text-wrap: balance;
+    .introduction {
+        line-height: 2rem;
+        margin-top: 100px;
     }
 
     .see-more-button {
         background-color: alpha(from var(--col-comp-prim) / 10%);
         border-radius: 10px;
         color: var(--col-acc-prim);
-        margin-top: 40px;
+        margin-top: 60px;
         padding: 10px 15px 10px 15px;
         transition:
             background-color 0.2s,
@@ -37,5 +35,6 @@
     .title-icon {
         font-size: min(6.25rem, 15vw);
         color: var(--col-comp-prim);
+        margin-top: 180px;
     }
 }
