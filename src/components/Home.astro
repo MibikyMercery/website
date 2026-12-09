@@ -9,11 +9,12 @@ const lang = getLangFromUrl(Astro.url);
 const t = getTranslations(lang);
 ---
 
-<div class="home">
-    <Icon class="title-icon" name={`title-${lang}`} />
-    <span class="introduction" set:html={t("home.introduction")} />
+<div id="home">
+    <Icon id="title-icon" name={`title-${lang}`} />
+    <span id="introduction" set:html={t("home.introduction")} />
+    <span id="author" set:html={t("home.author")} />
     <a
-        class="see-more-button"
+        id="see-more-button"
         href=`/${lang}/about`
         set:html={t("home.see-more")}
     />

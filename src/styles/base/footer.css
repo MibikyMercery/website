@@ -6,7 +6,7 @@ footer {
     grid-template-areas: "stack";
     z-index: 0;
 
-    .background {
+    #background {
         color: var(--col-comp-sec);
         background: radial-gradient(at bottom,
                 alpha(from currentColor / 20%) 0%,
@@ -19,7 +19,7 @@ footer {
         z-index: 0;
     }
 
-    .background::before {
+    #background::before {
         color: var(--col-comp-sec);
         background: radial-gradient(at bottom,
                 alpha(from currentColor / 4%) 0%,
@@ -32,7 +32,7 @@ footer {
         transition: opacity 0.4s;
     }
 
-    .content {
+    #content {
         display: grid;
         font: 0.75rem var(--font-technical-content);
         grid-area: stack;
@@ -42,20 +42,20 @@ footer {
         z-index: 1;
     }
 
-    .content:hover+.background::before {
+    #content:hover+#background::before {
         opacity: 1;
     }
 
-    .info {
+    #info {
         color: alpha(from var(--col-comp-prim) / 40%);
     }
 
-    .navigation {
+    #navigation {
         display: flex;
         gap: 20px;
     }
 
-    .navigation ul {
+    #navigation ul {
         list-style: none;
         display: flex;
         gap: 15px;

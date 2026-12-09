@@ -1,6 +1,6 @@
 @import './base/global/global.css';
 
-.page404 {
+#page404 {
 
     align-items: center;
     color: var(--col-comp-prim);
@@ -9,9 +9,9 @@
     font: 1.1rem/2.25rem var(--font-technical-content);
     padding: 0 20px;
 
-    .home-button,
-    .introduction,
-    .status {
+    #home-button,
+    #introduction,
+    #status {
         display: flex;
         justify-content: center;
         white-space: pre;
@@ -19,11 +19,11 @@
         text-wrap: balance;
     }
 
-    .happy-otter-icon {
+    #happy-otter-icon {
         font-size: 20rem;
     }
 
-    .home-button {
+    #home-button {
         background-color: var(--col-acc-sec);
         border: 1px solid alpha(from currentColor / 0%);
         border-radius: 10px;
@@ -33,15 +33,15 @@
         width: 80px;
     }
 
-    .home-button:hover {
+    #home-button:hover {
         border-color: alpha(from currentColor / 50%);
     }
 
-    .status {
+    #status {
         margin: 30px 0 20px 0;
     }
 
-    .status-code {
+    #status-code {
         color: var(--col-acc-prim);
     }
 }

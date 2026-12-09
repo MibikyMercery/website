@@ -8,10 +8,10 @@ header {
     position: fixed;
     z-index: 1;
 
-    .background {
+    #background {
         -webkit-backdrop-filter: blur(10px);
         backdrop-filter: blur(10px);
-        background: rgba(0, 0, 0, 20%);
+        background: rgba(26, 23, 23, 0.2);
         border-image: linear-gradient(to right,
                 alpha(from var(--col-comp-prim-var) / 0%),
                 alpha(from var(--col-comp-prim-var) / 50%),
@@ -25,7 +25,7 @@ header {
         z-index: 0;
     }
 
-    .content {
+    #content {
         display: grid;
         grid-area: stack;
         grid-template-columns: 80px 1fr 80px;
@@ -34,7 +34,7 @@ header {
         z-index: 1;
     }
 
-    .language-button {
+    #language-button {
         color: var(--col-comp-prim-var);
         display: flex;
         background-color: alpha(from currentColor / 15%);
@@ -44,51 +44,92 @@ header {
         transition: background-color 0.2s, padding 0.2s;
     }
 
-    .language-button:hover {
+    #language-button:hover {
         background-color: alpha(from var(--col-comp-prim-var) / 30%);
         border-color: alpha(from currentColor / 60%);
         padding: 10.2px 12px;
     }
 
-    .language-button:active {
+    #language-button:active {
         background-color: alpha(from var(--col-acc-prim) / 60%);
     }
 
-    .language-button-container,
-    .logo-button-container,
-    .menu-button-container,
-    .navigation-container {
-        align-items: center;
-        display: flex;
-        justify-content: center;
-    }
-
-    .language-button-container {
-        grid-column: 3 / 4;
-        grid-row: 1 / 2;
-    }
-
-    .language-icon {
+    #language-icon {
         font-size: 1.6rem;
     }
 
-    .logo-icon {
+    #logo-icon {
         color: var(--col-dom-sec);
         font-size: 3.75rem;
         margin-bottom: -3.85px;
         transition: font-size 0.2s;
     }
 
-    .logo-icon:hover {
+    #logo-icon:hover {
         font-size: 4rem;
     }
 
-    .logo-icon:active {
+    #logo-icon:active {
         font-size: 3.5rem;
         opacity: 0.5;
     }
 
-    .menu-button {
+    #navigation {
+        display: flex;
+    }
+
+    #navigation ul {
+        list-style: none;
+        display: flex;
+        gap: clamp(10px, 2vw, 40px);
+    }
+
+    #overlay {
+        background-color: alpha(from var(--col-dom-sec) / 40%);
+        display: none;
+        inset: 0;
+        position: fixed;
+        z-index: 98;
+    }
+
+    #sidebar {
+        backdrop-filter: blur(10px);
+        background-color: alpha(from var(--col-acc-prim) / 15%);
+        box-shadow: -10px 0px 10px alpha(from var(--col-dom-sec) / 50%);
+        height: 100vh;
+        position: fixed;
+        right: -100%;
+        transition: right 0.5s;
+        width: 200px;
+        z-index: 99;
+
+        .language-button-container {
+            height: 85px;
+            width: 100px;
+        }
+
+        #navigation {
+            width: 100%;
+        }
+
+        #navigation ul {
+            flex-direction: column;
+            width: 100%;
+        }
+
+        #navigation-container {
+            padding: 0 5px;
+        }
+
+        .navigation-button {
+            justify-content: left;
+            height: 50px;
+            padding-left: 20px;
+            width: 100%;
+        }
+    }
+
+    #sidebar-button {
         background-color: alpha(from var(--col-comp-prim-var) / 15%);
         border-radius: 10px;
         border-width: 0;
@@ -98,17 +139,11 @@ header {
         z-index: 100;
     }
 
-    .menu-button:hover {
+    #sidebar-button:hover {
         background-color: alpha(from var(--col-comp-prim-var) / 25%);
     }
 
-    .menu-button-container {
-        display: none;
-        grid-column: 3 / 4;
-        grid-row: 1 / 2;
-    }
-
-    .menu-icon {
+    #sidebar-icon {
         cursor: pointer;
         inset: 0 0 auto auto;
         margin-bottom: -3.85px;
@@ -129,7 +164,7 @@ header {
         }
     }
 
-    .menu-icon.active {
+    #sidebar-icon.active {
         transform: rotate(45deg);
 
         .bottom,
@@ -138,30 +173,35 @@ header {
         }
     }
 
-    .navigation {
+    .language-button-container,
+    .logo-button-container,
+    .navigation-container,
+    .sidebar-button-container {
+        align-items: center;
         display: flex;
-        gap: 5px;
+        justify-content: center;
     }
 
-    .navigation ul {
-        list-style: none;
-        display: flex;
+    .language-button-container {
+        grid-column: 3 / 4;
+        grid-row: 1 / 2;
     }
 
     .navigation-button {
         align-items: center;
-        color: var(--col-comp-prim-var);
+        background-color: alpha(from var(--col-comp-prim-var) / 5%);
         border: 1px solid alpha(from currentColor / 0%);
         border-radius: 5px;
+        color: var(--col-comp-prim-var);
         display: flex;
         font-family: var(--font-prim-header);
-        height: 40px;
         justify-content: center;
+        padding: 12px 0;
         transition:
             background-color 0.2s,
             border-radius 0.6s,
             width 0.2s;
-        width: 95px;
+        width: 100px;
     }
 
     .navigation-button:hover {
@@ -174,53 +214,14 @@ header {
         background-color: alpha(from var(--col-acc-prim) / 60%);
     }
 
-    .overlay {
-        background-color: alpha(from var(--col-dom-sec) / 40%);
+    .sidebar-button-container {
         display: none;
-        inset: 0;
-        position: fixed;
-        z-index: 98;
-    }
-
-    .sidebar {
-        height: 100vh;
-        backdrop-filter: blur(10px);
-        background-color: alpha(from var(--col-acc-prim) / 15%);
-        box-shadow: -10px 0px 10px alpha(from var(--col-dom-sec) / 50%);
-        position: fixed;
-        right: -100%;
-        transition: right 0.5s;
-        width: 200px;
-        z-index: 99;
-
-        .language-button-container {
-            height: 85px;
-            width: 100px;
-        }
-
-        .navigation {
-            width: 100%;
-        }
-
-        .navigation ul {
-            flex-direction: column;
-            width: 100%;
-        }
-
-        .navigation-button {
-            justify-content: left;
-            height: 50px;
-            padding-left: 20px;
-            width: 100%;
-        }
-
-        .navigation-container {
-            padding: 0 5px;
-        }
+        grid-column: 3 / 4;
+        grid-row: 1 / 2;
     }
 }
 
-@media screen and (max-width: 600px) {
+@media (max-width: 600px) {
 
     header {
 
@@ -232,11 +233,15 @@ header {
             display: none;
         }
 
-        .sidebar.show {
+        #navigation-container {
+            display: none;
+        }
+
+        #sidebar.show {
             right: 0;
         }
-        
-        .sidebar.show ~ .overlay {
+
+        #sidebar.show~#overlay {
             display: block;
         }
     }

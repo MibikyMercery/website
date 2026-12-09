@@ -1,6 +1,6 @@
 @import './base/global/global.css';
 
-.home {
+#home {
 
     align-items: center;
     color: var(--col-comp-prim);
@@ -11,12 +11,16 @@
     text-align: center;
     text-wrap: balance;
 
-    .introduction {
+    #author {
+        margin-top: 15px;
+    }
+
+    #introduction {
         line-height: 2rem;
         margin-top: 100px;
     }
 
-    .see-more-button {
+    #see-more-button {
         background-color: alpha(from var(--col-comp-prim) / 10%);
         border-radius: 10px;
         color: var(--col-acc-prim);
@@ -27,12 +31,12 @@
             box-shadow 0.2s;
     }
 
-    .see-more-button:hover {
+    #see-more-button:hover {
         background-color: alpha(from var(--col-comp-prim) / 15%);
         box-shadow: 0 10px 20px alpha(from var(--col-comp-prim) / 30%);
     }
 
-    .title-icon {
+    #title-icon {
         font-size: min(6.25rem, 15vw);
         color: var(--col-comp-prim);
         margin-top: 180px;
