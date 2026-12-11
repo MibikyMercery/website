@@ -31,10 +31,10 @@
         padding: 4px 14px 2px 14px;
         transition: border-color 0.2s;
         width: 80px;
-    }
 
-    #home-button:hover {
-        border-color: alpha(from currentColor / 50%);
+        &:hover {
+            border-color: alpha(from currentColor / 50%);
+        }
     }
 
     #status {

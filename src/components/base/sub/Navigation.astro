@@ -1,12 +1,13 @@
 ---
+import { ProjectsNavigation } from "./sub";
 import { getLangFromUrl, getTranslations } from "@/lib/utils";
 
 const lang = getLangFromUrl(Astro.url);
 const t = getTranslations(lang);
 ---
 
-<nav id="navigation">
-    <ul>
+<nav class="navigation">
+    <ul class="main-menu">
         <li>
             <a class="navigation-button" href={`/${lang}/`}>
                 {t("nav.home")}
@@ -18,9 +19,7 @@ const t = getTranslations(lang);
             </a>
         </li>
         <li>
-            <a class="navigation-button" href={`/${lang}/projects/`}>
-                {t("nav.projects")}
-            </a>
+            <ProjectsNavigation />
         </li>
         <li>
             <a class="navigation-button" href={`/${lang}/contact/`}>

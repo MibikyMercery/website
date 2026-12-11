@@ -6,6 +6,23 @@ footer {
     grid-template-areas: "stack";
     z-index: 0;
 
+
+    .navigation-button {
+        color: alpha(from var(--col-comp-prim) / 60%);
+        display: flex;
+
+        &:hover {
+            color: alpha(from var(--col-acc-prim) / 60%);
+        }
+    }
+
+    .layer {
+        align-items: center;
+        display: flex;
+        justify-content: center;
+        height: 25px;
+    }
+
     #background {
         color: var(--col-comp-sec);
         background: radial-gradient(at bottom,
@@ -17,19 +34,19 @@ footer {
         position: relative;
         transition: opacity 0.4s;
         z-index: 0;
-    }
 
-    #background::before {
-        color: var(--col-comp-sec);
-        background: radial-gradient(at bottom,
-                alpha(from currentColor / 4%) 0%,
-                alpha(from currentColor / 2%) 40%,
-                alpha(from currentColor / 0%) 100%);
-        content: '';
-        inset: 0;
-        opacity: 0;
-        position: absolute;
-        transition: opacity 0.4s;
+        &::before {
+            color: var(--col-comp-sec);
+            background: radial-gradient(at bottom,
+                    alpha(from currentColor / 4%) 0%,
+                    alpha(from currentColor / 2%) 40%,
+                    alpha(from currentColor / 0%) 100%);
+            content: '';
+            inset: 0;
+            opacity: 0;
+            position: absolute;
+            transition: opacity 0.4s;
+        }
     }
 
     #content {
@@ -40,40 +57,24 @@ footer {
         inset: auto 0;
         height: 80px;
         z-index: 1;
-    }
 
-    #content:hover+#background::before {
-        opacity: 1;
+        &:hover+#background::before {
+            opacity: 1;
+        }
     }
 
     #info {
         color: alpha(from var(--col-comp-prim) / 40%);
     }
 
-    #navigation {
-        display: flex;
-        gap: 20px;
-    }
-
-    #navigation ul {
+    .main-menu {
         list-style: none;
         display: flex;
         gap: 15px;
     }
 
-    .navigation-button {
-        color: alpha(from var(--col-comp-prim) / 60%);
+    #navigation {
         display: flex;
-    }
-
-    .navigation-button:hover {
-        color: alpha(from var(--col-acc-prim) / 60%);
-    }
-
-    .layer {
-        align-items: center;
-        display: flex;
-        justify-content: center;
-        height: 25px;
+        gap: 20px;
     }
 }

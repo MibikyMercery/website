@@ -29,11 +29,11 @@
         transition:
             background-color 0.2s,
             box-shadow 0.2s;
-    }
 
-    #see-more-button:hover {
-        background-color: alpha(from var(--col-comp-prim) / 15%);
-        box-shadow: 0 10px 20px alpha(from var(--col-comp-prim) / 30%);
+        &:hover {
+            background-color: alpha(from var(--col-comp-prim) / 15%);
+            box-shadow: 0 10px 20px alpha(from var(--col-comp-prim) / 30%);
+        }
     }
 
     #title-icon {

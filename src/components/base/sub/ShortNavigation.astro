@@ -1,0 +1,26 @@
+---
+import { getLangFromUrl, getTranslations } from "@/lib/utils";
+
+const lang = getLangFromUrl(Astro.url);
+const t = getTranslations(lang);
+---
+
+<nav id="navigation">
+    <ul class="main-menu">
+        <li>
+            <a class="navigation-button" href={`/${lang}/`}>
+                {t("nav.home")}
+            </a>
+        </li>
+        <li>
+            <a class="navigation-button" href={`/${lang}/about/`}>
+                {t("nav.about")}
+            </a>
+        </li>
+        <li>
+            <a class="navigation-button" href={`/${lang}/contact/`}>
+                {t("nav.contact")}
+            </a>
+        </li>
+    </ul>
+</nav>

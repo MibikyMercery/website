@@ -1,0 +1,49 @@
+---
+import { getLangFromUrl, getTranslations } from "@/lib/utils";
+
+const lang = getLangFromUrl(Astro.url);
+const t = getTranslations(lang);
+---
+
+<div class="projects-navigation">
+    <button
+        aria-controls="projects-menu"
+        aria-expanded="false"
+        aria-label="show or hide the projects menu"
+        class="navigation-button projects-menu-button"
+    >
+        {t("nav.projects")}
+        <svg
+            class="projects-menu-icon"
+            viewBox="4 4 16 16"
+            width="16"
+            xmlns="http://www.w3.org/2000/svg"
+        >
+            <path
+                style="stroke-width:2;stroke-linecap:round;stroke-linejoin:round"
+                d="M 17.3,9.35 12,14.65 6.7,9.35"
+                id="path1"
+            />
+        </svg>
+    </button>
+    <div class="projects-menu-container">
+        <ul class="projects-menu" id="projects-menu">
+            <li>
+                <a
+                    class="sub-navigation-button"
+                    href={`/${lang}/projects/graphism`}
+                >
+                    Graphism
+                </a>
+            </li>
+            <li>
+                <a
+                    class="sub-navigation-button"
+                    href={`/${lang}/projects/screenplays`}
+                >
+                    Screenplays
+                </a>
+            </li>
+        </ul>
+    </div>
+</div>
