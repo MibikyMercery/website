@@ -1,6 +1,11 @@
 ---
-import { getLangFromUrl, getTranslations } from "@/lib/utils";
+import {
+    getLangFromUrl,
+    getNavigationButtonActivationFromUrl,
+    getTranslations,
+} from "@/lib/utils";
 
+const activation = getNavigationButtonActivationFromUrl(Astro.url);
 const lang = getLangFromUrl(Astro.url);
 const t = getTranslations(lang);
 ---
@@ -10,7 +15,7 @@ const t = getTranslations(lang);
         aria-controls="projects-menu"
         aria-expanded="false"
         aria-label="show or hide the projects menu"
-        class="navigation-button projects-menu-button"
+        class=`navigation-button ${activation.projects} projects-menu-button`
     >
         {t("nav.projects")}
         <svg

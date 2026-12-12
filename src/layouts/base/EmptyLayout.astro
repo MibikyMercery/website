@@ -1,4 +1,6 @@
 ---
+import "@/styles/base/body.css";
+
 import { Head } from "@/components/base";
 
 const { title } = Astro.props;
@@ -8,7 +10,7 @@ const { title } = Astro.props;
 <html lang="en">
 	<Head title={title} />
 	<body>
-		<main>
+		<main class="empty-layout">
 			<slot />
 		</main>
 	</body>

@@ -7,6 +7,11 @@
     margin: 0;
     padding: 0;
     text-decoration: none;
+
+    scrollbar-color:
+        color-mix(in srgb,
+            var(--col-gray-50) 80%,
+            var(--col-acc-sec)) var(--col-dom-prim);
 }
 
 /* -- Structure strategy --

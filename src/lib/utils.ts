@@ -26,6 +26,25 @@ export function getLangOplangFromUrl(url: URL) {
     return [lang, oplang as keyof typeof ui];
 }
 
+export function getNavigationButtonActivationFromUrl(url: URL) {
+    const [, , subfolder] = url.pathname.split("/");
+    const active = "navigation-button-on";
+    let map = {
+        "about": "",
+        "contact": "",
+        "home": "",
+        "projects": ""
+    }
+    if (!subfolder) {
+        map.home = active
+    }
+    else {
+        const key = subfolder as keyof typeof map;
+        map[key] = active;
+    }
+    return map
+}
+
 export function getSubPathname(url: string) {
     return url.toString().split('/').slice(2).join('/');
 }
@@ -35,10 +54,4 @@ export function getTranslations(lang: keyof typeof ui) {
     return function t(key: keyof (typeof ui)[typeof defaultLocale]) {
         return key in localizedUI ? localizedUI[key] : ui[defaultLocale][key];
     };
-}
-
-function htmlEncode(input: string) {
-    const textArea = document.createElement("textarea");
-    textArea.innerText = input;
-    return textArea.innerHTML.split("<br />").join("\n");
 }
