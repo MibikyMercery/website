@@ -53,7 +53,11 @@ header {
         width: 105px;
         z-index: 1;
 
-        &:hover {
+        &:active {
+            background-color: alpha(from var(--col-acc-prim) / 60%);
+        }
+
+        &:not(.no-hover):hover {
             background-color: alpha(from color-mix(in srgb,
                         var(--col-dom-prim) 60%,
                         currentColor) / 80%);
@@ -61,7 +65,7 @@ header {
             border-radius: 10px;
         }
 
-        &:active {
+        &:not(.no-hover):active {
             background-color: alpha(from var(--col-acc-prim) / 60%);
         }
     }
@@ -92,10 +96,13 @@ header {
         display: flex;
         flex-direction: column;
         margin-top: 55px;
+        max-height: calc(80dvh - 55px);
         gap: 5px;
         opacity: 0;
+        overflow-y: auto;
         padding: 10px;
         pointer-events: none;
+        scrollbar-width: thin;
         transition: opacity 0.4s;
     }
 
@@ -104,6 +111,7 @@ header {
     }
 
     .projects-menu-container {
+        align-items: flex-start;
         position: absolute;
         pointer-events: none;
 
@@ -252,6 +260,7 @@ header {
         display: flex;
         flex-direction: column;
         height: 100vh;
+        height: 100dvh;
         position: fixed;
         right: -100%;
         transition: right 0.4s;
@@ -291,6 +300,7 @@ header {
 
         .projects-menu {
             opacity: 1;
+            max-height: none;
         }
 
         .projects-menu-container {
@@ -301,8 +311,7 @@ header {
             transition: height 0.4s;
 
             &.show {
-                /* height: 185px; */
-                height: 405px;
+                height: 185px;
             }
         }
 

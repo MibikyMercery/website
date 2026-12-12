@@ -3,15 +3,25 @@
 // The technique using popover was avoided as the exit animation is still not
 // well supported accross browsers.
 
-import { mediaIndex } from './media.js';
+import { mediaIndex, isTactileScreen } from './media.js';
 
 // Call the necessary elements.
+const navigationButtons =
+	[...document.getElementsByClassName('navigation-button')];
 const projectsMenuButtons =
 	[...document.getElementsByClassName('projects-menu-button')];
 const projectsMenuContainers =
 	[...document.getElementsByClassName('projects-menu-container')];
 const projectsMenuIcons =
 	[...document.getElementsByClassName('projects-menu-icon')];
+
+// Deactivate the hover effect of navigation buttons when using a tactile
+// screen.
+if (isTactileScreen()) {
+	navigationButtons.forEach(button => {
+		button.classList.add('no-hover');
+	})
+}
 
 // Handle the projects menu open/close through mouse click.
 projectsMenuButtons.forEach(button => {
@@ -20,20 +30,22 @@ projectsMenuButtons.forEach(button => {
 	});
 })
 
-// Handle the projects menu open/close through mouse hover (only for wide
-// configuration).
-projectsMenuButtons[0].addEventListener('mouseover', () => {
-	showProjectsMenu();
-})
-projectsMenuButtons[0].addEventListener('mouseout', () => {
-	hideProjectsMenu();
-})
-projectsMenuContainers[0].addEventListener('mouseover', () => {
-	showProjectsMenu();
-})
-projectsMenuContainers[0].addEventListener('mouseout', () => {
-	hideProjectsMenu();
-});
+// Handle the projects menu open/close through mouse hover (only for not tactile
+// screen and wide screen configuration).
+if (!isTactileScreen()) {
+	projectsMenuButtons[0].addEventListener('mouseover', () => {
+		showProjectsMenu();
+	})
+	projectsMenuButtons[0].addEventListener('mouseout', () => {
+		hideProjectsMenu();
+	})
+	projectsMenuContainers[0].addEventListener('mouseover', () => {
+		showProjectsMenu();
+	})
+	projectsMenuContainers[0].addEventListener('mouseout', () => {
+		hideProjectsMenu();
+	});
+}
 
 // Close the menu of a click is made out the projects button and menu.
 projectsMenuButtons.forEach((_, index) => {

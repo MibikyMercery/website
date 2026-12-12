@@ -1,4 +1,4 @@
-import { isMobile, media } from './media.js';
+import { isLowWidthScreen, media } from './media.js';
 import { hideProjectsMenuIndex } from './projects-menu.js'
 
 // Call the necessary elements.
@@ -49,7 +49,7 @@ function updateAccessibility() {
 
 function updateSidebar() {
     // Update the sidebar.
-    if (!isMobile()) {
+    if (!isLowWidthScreen()) {
         hideProjectsMenuIndex(1);
         closeSidebar();
     };
